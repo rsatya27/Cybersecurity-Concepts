@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberAware</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <h1 class="logo">CyberAware</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#cia">CIA Triad</a></li>
+        <li><a href="#states">Data States</a></li>
+        <li><a href="#auth">Authentication</a></li>
+        <li><a href="#passwords">Passwords</a></li>
+        <li><a href="#phishing">Phishing</a></li>
+        <li><a href="#social">Social</a></li>
+        <li><a href="#threats">Threats</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h2>Cybersecurity for Smart Organizations</h2>
+    <p>Your data is valuable — protect it with clarity, not complexity.</p>
+    <a href="#cia" class="hero-btn">Explore</a>
+  </div>
+  <img src="https://source.unsplash.com/featured/?cybersecurity" class="hero-img" />
+</section>
+
+<main>
+
+<section id="cia" class="section">
+  <h2>CIA Triad</h2>
+  <p>The foundation of cybersecurity strategy.</p>
+  <div class="three-col">
+    <div><h3>Confidentiality</h3><p>Only authorized access to data.</p></div>
+    <div><h3>Integrity</h3><p>Data remains accurate and trustworthy.</p></div>
+    <div><h3>Availability</h3><p>Systems accessible when needed.</p></div>
+  </div>
+</section>
+
+<section id="states" class="section alt">
+  <h2>3 States of Data</h2>
+  <ul class="list">
+    <li><strong>Data at Rest</strong> — stored data</li>
+    <li><strong>Data in Transit</strong> — moving across networks</li>
+    <li><strong>Data in Use</strong> — actively processed</li>
+  </ul>
+</section>
+
+<section id="auth" class="section">
+  <h2>Authentication Types</h2>
+  <div class="three-col">
+    <div><h3>Something You Know</h3><p>Password or PIN.</p></div>
+    <div><h3>Something You Have</h3><p>Phone or security token.</p></div>
+    <div><h3>Something You Are</h3><p>Biometric identity.</p></div>
+  </div>
+</section>
+
+<section id="passwords" class="section alt">
+  <h2>Password Strength</h2>
+  <input id="pwd" type="password" placeholder="Try typing a password">
+  <meter id="pwd-meter" min="0" max="4" value="0"></meter>
+  <p id="pwd-feedback"></p>
+</section>
+
+<section id="phishing" class="section">
+  <h2>Phishing</h2>
+  <p>Email & messaging deception — a common attack method.</p>
+</section>
+
+<section id="social" class="section alt">
+  <h2>Social Engineering</h2>
+  <p>Targeting people instead of systems.</p>
+</section>
+
+<section id="threats" class="section">
+  <h2>Threat Examples</h2>
+  <ul class="list">
+    <li>Malware & Ransomware</li>
+    <li>Insider Threats</li>
+    <li>DDoS Attacks</li>
+  </ul>
+</section>
+
+<section id="sources" class="section alt">
+  <h2>Sources</h2>
+  <ul class="list">
+    <li>Cyber.org</li>
+    <li>NIST</li>
+    <li>OWASP</li>
+    <li>CISA</li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> CyberAware</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
